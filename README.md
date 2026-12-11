@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+meaningful+software+solutions;Passionate+about+Backend+Development;Exploring+Microservices+%26+System+Design;Turning+ideas+into+working+applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+meaningful+software+solutions;Passionate+on+Backend+Development;Exploring+Microservices+%26+System+Design;Turning+ideas+into+working+applications" alt="Typing SVG" />
 </a>
 
 </div>
