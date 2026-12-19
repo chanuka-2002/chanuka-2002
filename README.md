@@ -41,44 +41,40 @@ currently_learning:
 - 🚀 Always exploring new technologies and improving my engineering skills.
 - 🔗 **Portfolio:** [chanukabandara-dev.vercel.app](https://chanukabandara-dev.vercel.app/)
 
-## 🛠️ Tech Stack
 
-### Programming Languages
+## 🛠️ Technical Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cs,python,js,ts,c&theme=dark" />
-</p>
+```mermaid
+mindmap
+  root((Technical Skills))
+    Programming Languages
+      Java · C#
+      Python · C
+      JavaScript · TypeScript
+    Frontend Development
+      React · Next.js
+      HTML · CSS
+      Tailwind CSS · Material UI
+    Backend Development
+      Spring Boot
+      ASP.NET Core
+      Node.js
+    Mobile Development
+      React Native
+      Expo
+      Redux Toolkit
+    Databases
+      MySQL
+      PostgreSQL
+      MongoDB
+      SQL Server
+    Tools and Technologies
+      Git · GitHub
+      Docker · Postman
+      VS Code · Visual Studio
+      IntelliJ IDEA · Unity
+```
 
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,materialui&theme=dark" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,dotnet,nodejs&theme=dark" />
-</p>
-
-### Mobile Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,redux&theme=dark" />
-  <img src="https://cdn.simpleicons.org/expo/FFFFFF" width="48" height="48" alt="Expo" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,idea,vscode,visualstudio,unity&theme=dark" />
-</p>
 
 ## 🚀 Featured Projects
 
